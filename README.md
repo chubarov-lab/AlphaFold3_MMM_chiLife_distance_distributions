@@ -8,7 +8,7 @@ The scripts are written in Python and use common scientific Python libraries. Nu
 
 **Input Data**
 
-The scripts are designed to work with AlphaFold3 output data and MMM.
+The scripts are designed to work with AlphaFold3 output data (cif/pdb) and MMM (txt).
 
 **Repository Contents**
 
