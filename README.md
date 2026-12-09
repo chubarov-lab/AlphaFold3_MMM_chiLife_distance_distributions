@@ -1,6 +1,6 @@
 # AlphaFold3_MMM_chiLife_distance_distributions
 
-Python scripts and tools for the processing, analysis, fitting, and visualization of distance distribution obtained by MMM and chilife from AlphaFold3 simulation structure.
+Python scripts and tools for the processing, analysis, fitting, and visualization of distance distribution obtained by MMM and chilife from AlphaFold3 structure simulation.
 
 **Requirements**
 
